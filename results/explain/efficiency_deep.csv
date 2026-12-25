@@ -1,0 +1,3 @@
+model,n_params,ms_per_1k_images
+densenet_ft,6956931,1477.0
+densenet_tsk,7022040,1484.3

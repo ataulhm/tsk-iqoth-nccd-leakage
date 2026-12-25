@@ -1,0 +1,12 @@
+{
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "extract_seconds_pad": 3.686,
+  "ms_per_1k_images_pad": 3360.0,
+  "extract_seconds_resize": 3.869,
+  "ms_per_1k_images_resize": 3526.6,
+  "extract_seconds_crop": 3.802,
+  "ms_per_1k_images_crop": 3465.6
+}

@@ -1,0 +1,35 @@
+{
+  "n_images": 1097,
+  "per_class": {
+    "Malignant": 561,
+    "Normal": 416,
+    "Benign": 120
+  },
+  "exact_duplicate_extra_copies": 43,
+  "extra_copies_per_class": {
+    "Benign": 18,
+    "Malignant": 14,
+    "Normal": 11
+  },
+  "duplicate_groups_across_classes": 0,
+  "after_dedup_per_class": {
+    "Malignant": 547,
+    "Normal": 405,
+    "Benign": 102
+  },
+  "sizes_per_class": {
+    "Benign|512x512": 120,
+    "Malignant|511x404": 1,
+    "Malignant|512x512": 501,
+    "Malignant|623x512": 31,
+    "Malignant|801x512": 28,
+    "Normal|506x331": 1,
+    "Normal|512x512": 415
+  },
+  "non_square_per_class": {
+    "Malignant": 60,
+    "Normal": 1
+  },
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

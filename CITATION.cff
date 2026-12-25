@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Interpretable TSK fuzzy classification of the Benign class under leakage-aware evaluation of the IQ-OTH/NCCD lung CT dataset"
+authors:
+  - family-names: Mandal
+    given-names: Ataul Hoque
+  - family-names: Chakraborty
+    given-names: Sanjukta
+license: MIT
+date-released: 2026-12-23

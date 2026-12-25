@@ -1,0 +1,9 @@
+comparison,TSK_only_correct,other_only_correct,p_exact,p_holm
+TSK-R8 vs TSK-R4,3,4,1.0,1.0
+TSK-R8 vs TSK-R16,4,7,0.548828125,1.0
+TSK-R8 vs LogReg,3,6,0.5078125,1.0
+TSK-R8 vs SVM,4,8,0.3876953125,1.0
+TSK-R8 vs RF,9,6,0.6072387695312499,1.0
+TSK-R8 vs MLP,4,6,0.75390625,1.0
+TSK-R8 vs densenet_ft,3,6,0.5078125,1.0
+TSK-R8 vs densenet_tsk,5,6,1.0,1.0
